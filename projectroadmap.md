@@ -1,30 +1,31 @@
-# Project Roadmap
-
-## Sprint 1
-Assigned to: Enoch Abijo
-
-- [x] Create GitHub repository.
-- [x] Create README.md.
-- [ ] Find an existing Python expense tracker repository.
-- [ ] Clone the existing repository.
-- [ ] Review and run the existing Python code.
-- [ ] Document research findings.
-
 ## Existing Codebase Evaluation
 
-Repository URL: Pending
+Repository:
+https://github.com/hakiKhuva/expense-tracker
 
-Research Findings: Pending
+### Research Findings
+The application uses Python, Flask, SQLite,
+SQLAlchemy, and Matplotlib to support a web-based
+expense tracker.
 
-Testing Results: Pending
+### Issues Encountered
+- Missing Python dependencies.
+- Dependency installation errors.
+- Missing SQLite database table.
 
-## Sprint 2
-Assigned to: Enoch Abijo
+### Solutions
+- Installed Flask-Migrate.
+- Installed user-agents.
+- Installed Matplotlib.
+- Installed Flask-WTF.
+- Addressed the database initialization issue.
 
-- [ ] Create the main Python application.
-- [ ] Develop income entry function.
-- [ ] Develop expense entry function.
-- [ ] Add expense categories.
-- [ ] Calculate remaining balance.
-- [ ] Implement CSV file storage.
-- [ ] Test and debug the application.
+### Testing Results
+I successfully launched the Flask application
+and accessed the login page through my browser.
+
+### Project Evaluation
+This repository provides a useful reference for
+developing my own personal expense tracker.
+I plan to use a simpler approach with Python
+and CSV file storage.
