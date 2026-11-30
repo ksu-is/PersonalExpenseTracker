@@ -1,3 +1,27 @@
+income_records = []
+
+
+def add_income():
+    try:
+        amount = float(input("Enter income amount: $"))
+
+        if amount <= 0:
+            print("Amount must be greater than zero.")
+            return
+
+        source = input("Enter income source: ")
+
+        income_records.append({
+            "amount": amount,
+            "source": source
+        })
+
+        print(f"Income of ${amount:.2f} added successfully.")
+
+    except ValueError:
+        print("Please enter a valid amount.")
+
+
 def display_menu():
     print("\n===== Personal Expense Tracker =====")
     print("1. Add Income")
@@ -13,7 +37,7 @@ def main():
         choice = input("Select an option: ")
 
         if choice == "1":
-            print("Income feature coming soon.")
+            add_income()
         elif choice == "2":
             print("Expense feature coming soon.")
         elif choice == "3":
