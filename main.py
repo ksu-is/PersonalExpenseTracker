@@ -45,6 +45,15 @@ def add_expense():
     except ValueError:
         print("Please enter a valid amount.")
 
+def view_balance():
+    total_income = sum(record["amount"] for record in income_records)
+    total_expenses = sum(record["amount"] for record in expense_records)
+    balance = total_income - total_expenses
+
+    print("\n===== Account Balance =====")
+    print(f"Total Income: ${total_income:.2f}")
+    print(f"Total Expenses: ${total_expenses:.2f}")
+    print(f"Remaining Balance: ${balance:.2f}")
 
 def display_menu():
     print("\n===== Personal Expense Tracker =====")
@@ -65,7 +74,7 @@ def main():
         elif choice == "2":
             add_expense()
         elif choice == "3":
-            print("Balance feature coming soon.")
+            view_balance()
         elif choice == "4":
             print("Spending summary coming soon.")
         elif choice == "5":
