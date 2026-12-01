@@ -39,6 +39,6 @@ Assigned to: Enoch Abijo
 - [x] Develop expense entry function.
 - [x] Add expense categories.
 - [x] Calculate remaining balance.
-- [ ] Implement CSV file storage.
+- [x] Implement CSV file storage.
 - [ ] Add spending summaries.
 - [ ] Test and debug the completed application.
