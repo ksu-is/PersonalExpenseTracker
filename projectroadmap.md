@@ -40,5 +40,5 @@ Assigned to: Enoch Abijo
 - [x] Add expense categories.
 - [x] Calculate remaining balance.
 - [x] Implement CSV file storage.
-- [ ] Add spending summaries.
-- [ ] Test and debug the completed application.
+- [x] Add spending summaries.
+- [x] Test and debug the completed application.
