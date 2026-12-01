@@ -106,7 +106,29 @@ def view_balance():
     print(f"Total Expenses: ${total_expenses:.2f}")
     print(f"Remaining Balance: ${balance:.2f}")
 
+def view_summary():
+    if not expense_records:
+        print("No expenses recorded yet.")
+        return
 
+    categories = {}
+
+    for record in expense_records:
+        category = record["category"].strip().title()
+        amount = record["amount"]
+
+        if category in categories:
+            categories[category] += amount
+        else:
+            categories[category] = amount
+
+    print("\n===== Spending Summary =====")
+
+    for category, amount in categories.items():
+        print(f"{category}: ${amount:.2f}")
+
+    total = sum(categories.values())
+    print(f"Total Spending: ${total:.2f}")
 def display_menu():
     print("\n===== Personal Expense Tracker =====")
     print("1. Add Income")
@@ -130,7 +152,7 @@ def main():
         elif choice == "3":
             view_balance()
         elif choice == "4":
-            print("Spending summary coming soon.")
+                view_summary()
         elif choice == "5":
             print("Thank you for using Expense Tracker!")
             break
